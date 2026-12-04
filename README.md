@@ -25,7 +25,7 @@ Cada configuración de datos se entrena con tres semillas (42, 43, 44) y varias 
 | `dataset_aumentado2`, `dataset_aumentado_aleatorio` | Derivados de `dataset_A`; pesados | Se regeneran con `pipeline_previo/raiz_D_mariposa/aumentacion.py` (ver *Aumentados* abajo) |
 | `natarulis` (3448 fotos de iNaturalist) | Licencias de cada fotógrafo (no se redistribuyen) | Descargar de iNaturalist (ver *natarulis* abajo) |
 | Pesos `.pt`, `runs/`, `logs/`, imágenes, PDFs, zips | Pesados / no publicables | Se generan al entrenar |
-| Artículo en LaTeX, póster, referencias | Trabajo en redacción | — |
+| Artículo en LaTeX, póster, referencias | Trabajo en redacción; no se incluye en el repositorio | [Artículo en Overleaf (solo lectura)](https://es.overleaf.com/project/6b020051ab167039583df63a/share#e82089144c334a83e0e64d20b0a92202b542b5f90dcd0c0f) |
 
 ## Estructura
 
